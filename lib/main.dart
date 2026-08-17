@@ -50,7 +50,7 @@ class SmsApp extends StatelessWidget {
           builder: (context, uiError, _) {
             return Stack(
               children: [
-                if (child != null) child,
+                ?child,
                 if (uiError != null)
                   Positioned(
                     left: 8,
