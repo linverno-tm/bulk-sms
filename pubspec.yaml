@@ -1,5 +1,5 @@
 name: sms
-description: "A new Flutter project."
+description: "Android bulk SMS sender - imports and normalizes phone numbers, sends via a native Kotlin foreground service."
 # The following line prevents the package from being accidentally published to
 # pub.dev using `flutter pub publish`. This is preferred for private packages.
 publish_to: 'none' # Remove this line if you wish to publish to pub.dev
